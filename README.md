@@ -27,7 +27,7 @@ run = client.actor("rel8ble/gitex-gulfood-exhibitors-scraper").call(run_input={
     "includeDetails": True,           # website, socials, products, brands
     "maxResultsPerShow": 100,         # 0 = the whole list
 })
-for e in client.dataset(run["defaultDatasetId"]).iterate_items():
+for e in client.dataset(run.default_dataset_id).iterate_items():
     print(e["stand"], "|", e["companyName"], "|", e["country"], "|", e.get("website"))
 ```
 
