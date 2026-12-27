@@ -93,7 +93,7 @@ Full field list: show, showTitle, edition, showCity, exhibitorListUrl, exhibitor
 
 ## Price and limits
 
-- $0.90 per 1,000 exhibitor rows (pay per result, no start fee). Failed requests are not charged.
+- $1.50 per 1,000 exhibitor rows (pay per result, no start fee). Failed requests are not charged.
 - Company-level data only: the directories publish company profiles, and that is all this collects.
 - The directories answer slowly; a full Gulfood list with details takes a while, so start with a sector or country filter.
 
